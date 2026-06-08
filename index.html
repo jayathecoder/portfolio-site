@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaya Vishwakarma — Software Engineer</title>
+  <meta name="description" content="Jaya Vishwakarma — Backend Software Engineer with 3 years of experience building and optimizing scalable systems, REST APIs, and enterprise reporting platforms with Java, C++, Spring Boot, TypeScript & PostgreSQL." />
+  <meta name="author" content="Jaya Vishwakarma" />
+  <meta name="keywords" content="Jaya Vishwakarma, Software Engineer, Backend Engineer, Java, Spring Boot, C++, TypeScript, PostgreSQL, Microservices, System Design, IBM, TCS" />
+  <meta name="theme-color" content="#070a14" />
+  <link rel="canonical" href="https://jaya-vishwakarma.dev/" />
+
+  <!-- Favicon (inline SVG monogram) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='.5' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%23ff4d8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a14'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='url(%23g)'%3EJV%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jaya-vishwakarma.dev/" />
+  <meta property="og:title" content="Jaya Vishwakarma — Software Engineer" />
+  <meta property="og:description" content="Backend Software Engineer crafting scalable systems, REST APIs & high-performance reporting engines." />
+  <meta property="og:image" content="https://jaya-vishwakarma.dev/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jaya Vishwakarma — Software Engineer" />
+  <meta name="twitter:description" content="Backend Software Engineer crafting scalable systems, REST APIs & high-performance reporting engines." />
+  <meta name="twitter:image" content="https://jaya-vishwakarma.dev/assets/og-image.png" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaya Vishwakarma",
+    "jobTitle": "Software Engineer",
+    "email": "mailto:jayas9239@gmail.com",
+    "telephone": "+91-6306393453",
+    "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+    "url": "https://jaya-vishwakarma.dev",
+    "alumniOf": "APJ Abdul Kalam Technical University",
+    "worksFor": { "@type": "Organization", "name": "IBM Software Labs" },
+    "sameAs": [
+      "https://linkedin.com/in/jaya-vishwakarma-774b29216",
+      "https://leetcode.com/jayathecoder"
+    ],
+    "knowsAbout": ["Java", "C++", "Spring Boot", "TypeScript", "PostgreSQL", "Microservices", "System Design", "Distributed Systems", "Performance Optimization"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__mono">JV<span>_</span></div>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+  </div>
+
+  <!-- ===== Animated background ===== -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-fx__grid"></div>
+    <div class="bg-fx__blob bg-fx__blob--1"></div>
+    <div class="bg-fx__blob bg-fx__blob--2"></div>
+    <div class="bg-fx__blob bg-fx__blob--3"></div>
+    <div class="bg-fx__noise"></div>
+  </div>
+
+  <!-- ===== Scroll progress ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__brand" aria-label="Home">
+        <span class="nav__logo">JV</span>
+        <span class="nav__brand-text">Jaya<span>.</span>Vishwakarma</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.5" y1="4.5" x2="6.6" y2="6.6"/><line x1="17.4" y1="17.4" x2="19.5" y2="19.5"/><line x1="4.5" y1="19.5" x2="6.6" y2="17.4"/><line x1="17.4" y1="6.6" x2="19.5" y2="4.5"/></g></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--ghost nav__resume" href="assets/resume.pdf" download>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Resume
+        </a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="hero__eyebrow"><span class="status-dot"></span> Available for backend & platform roles</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="grad-text">Jaya Vishwakarma</span>
+          </h1>
+          <h2 class="hero__role">
+            <span class="hero__role-static">I build</span>
+            <span class="hero__role-typed" id="typed"></span>
+          </h2>
+          <p class="hero__lede">
+            Backend Software Engineer with <strong>3 years</strong> of experience designing
+            scalable systems, high-performance reporting engines, and clean REST APIs —
+            currently at <strong>IBM Software Labs</strong>.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+
+          <ul class="hero__socials" aria-label="Social links">
+            <li><a href="https://linkedin.com/in/jaya-vishwakarma-774b29216" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.2 8.3h4.56V24H.2zM8.34 8.3h4.37v2.15h.06c.61-1.15 2.1-2.36 4.32-2.36 4.62 0 5.47 3.04 5.47 7v8.91h-4.56v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V24H8.34z"/></svg>
+            </a></li>
+            <li><a href="https://leetcode.com/jayathecoder" target="_blank" rel="noopener" aria-label="LeetCode">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M13.48 0a1.37 1.37 0 0 0-.96.4L4.7 8.49a3.7 3.7 0 0 0 0 5.18l4.4 4.42a3.7 3.7 0 0 0 5.18 0l2.04-2.05a1.37 1.37 0 0 0-1.94-1.94l-2.04 2.05a.96.96 0 0 1-1.36 0l-4.4-4.42a.96.96 0 0 1 0-1.36l7.82-8.09a1.37 1.37 0 0 0-.94-2.3zm5.9 9.36a1.37 1.37 0 0 0 0 2.74h3.25a1.37 1.37 0 0 0 0-2.74z"/></svg>
+            </a></li>
+            <li><a href="mailto:jayas9239@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5zM4.2 6l7.8 5.6L19.8 6z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <!-- Code-card visual -->
+        <div class="hero__visual reveal" data-delay="120">
+          <div class="codecard glass">
+            <div class="codecard__bar">
+              <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+              <span class="codecard__file">engineer.java</span>
+            </div>
+            <pre class="codecard__code"><code><span class="c-kw">class</span> <span class="c-cls">Engineer</span> <span class="c-pn">{</span>
+  <span class="c-kw">String</span> name      <span class="c-pn">=</span> <span class="c-str">"Jaya Vishwakarma"</span><span class="c-pn">;</span>
+  <span class="c-kw">String</span> role      <span class="c-pn">=</span> <span class="c-str">"Backend Engineer"</span><span class="c-pn">;</span>
+  <span class="c-kw">String[]</span> stack   <span class="c-pn">=</span> <span class="c-pn">{</span><span class="c-str">"Java"</span>, <span class="c-str">"Spring"</span>, <span class="c-str">"C++"</span><span class="c-pn">};</span>
+  <span class="c-kw">int</span> yearsExp     <span class="c-pn">=</span> <span class="c-num">3</span><span class="c-pn">;</span>
+
+  <span class="c-kw">boolean</span> <span class="c-fn">shipsQuality</span><span class="c-pn">()</span> <span class="c-pn">{</span>
+    <span class="c-kw">return</span> <span class="c-num">true</span><span class="c-pn">;</span>
+  <span class="c-pn">}</span>
+<span class="c-pn">}</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee of stats -->
+      <div class="stats container reveal">
+        <div class="stat glass"><span class="stat__num" data-count="3" data-suffix="+">0</span><span class="stat__label">Years experience</span></div>
+        <div class="stat glass"><span class="stat__num" data-count="60" data-suffix="%">0</span><span class="stat__label">Latency reduced</span></div>
+        <div class="stat glass"><span class="stat__num" data-count="10000" data-suffix="+">0</span><span class="stat__label">Requests handled</span></div>
+        <div class="stat glass"><span class="stat__num" data-count="9.2" data-decimals="1">0</span><span class="stat__label">B.Tech CGPA</span></div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span class="mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">01</span>
+          <h2 class="section__title">About <span class="grad-text">me</span></h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a backend-focused software engineer who enjoys turning messy,
+              high-stakes systems into fast, reliable ones. Over the past
+              <strong>3 years</strong> I've worked across enterprise reporting platforms,
+              workforce-management backends, and large-scale C++ rendering engines.
+            </p>
+            <p>
+              My day-to-day blends deep <strong>root-cause debugging</strong>,
+              <strong>performance optimization</strong>, and clean
+              <strong>API &amp; system design</strong>. I care about correctness under
+              load, readable code, and shipping fixes that real enterprise customers feel.
+            </p>
+            <p>
+              Outside of shipping features, you'll find me sharpening
+              data-structures &amp; algorithms on
+              <a href="https://leetcode.com/jayathecoder" target="_blank" rel="noopener">LeetCode</a>.
+            </p>
+            <div class="about__chips">
+              <span class="chip">📍 Pune, India</span>
+              <span class="chip">💼 IBM Software Labs</span>
+              <span class="chip">🎓 B.Tech CSE · 9.2 CGPA</span>
+            </div>
+          </div>
+
+          <aside class="about__card glass reveal" data-delay="120">
+            <h3 class="about__card-title">What I bring</h3>
+            <ul class="about__list">
+              <li><span class="about__ico">⚡</span> Performance tuning &amp; profiling</li>
+              <li><span class="about__ico">🧩</span> Scalable REST APIs &amp; microservices</li>
+              <li><span class="about__ico">🔍</span> Production debugging &amp; RCA</li>
+              <li><span class="about__ico">🗄️</span> SQL &amp; query optimization</li>
+              <li><span class="about__ico">🔐</span> Auth: OAuth 2.0, RBAC, Azure AD</li>
+              <li><span class="about__ico">🐳</span> Docker &amp; container workflows</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">02</span>
+          <h2 class="section__title">Work <span class="grad-text">experience</span></h2>
+        </header>
+
+        <div class="timeline">
+          <!-- IBM -->
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-card__head">
+                <div>
+                  <h3 class="tl-card__role">Software Developer</h3>
+                  <p class="tl-card__org">IBM Software Labs (ISL) · Lucknow, India</p>
+                </div>
+                <span class="tl-card__date">May 2025 — Present</span>
+              </div>
+              <ul class="tl-card__list">
+                <li>Optimized backend request-processing workflows in <strong>IBM Cognos Analytics</strong>, reducing <strong>prompt execution latency by 60%</strong> and improving responsiveness for enterprise reporting workloads.</li>
+                <li>Resolved critical <strong>PDF export defects</strong> by debugging <strong>multilingual font rendering</strong>, character encoding, and text-layout issues within a large-scale <strong>C++ reporting engine</strong>.</li>
+                <li>Investigated and delivered fixes for complex reporting issues, including <strong>conditional chart-rendering defects</strong> and report-execution failures impacting enterprise customers.</li>
+                <li>Performed deep code-level debugging and root-cause analysis across reporting, rendering, and export services, collaborating with global engineering teams.</li>
+              </ul>
+              <div class="tl-card__tags">
+                <span>C++</span><span>Cognos Analytics</span><span>Performance</span><span>Debugging</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- TCS -->
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glass">
+              <div class="tl-card__head">
+                <div>
+                  <h3 class="tl-card__role">Systems Engineer — Backend Engineering</h3>
+                  <p class="tl-card__org">Tata Consultancy Services (TCS) · Delhi, India</p>
+                </div>
+                <span class="tl-card__date">Oct 2023 — Apr 2025</span>
+              </div>
+              <ul class="tl-card__list">
+                <li>Developed <strong>scalable backend services</strong> using <strong>Node.js</strong>, <strong>TypeScript</strong>, and <strong>PostgreSQL</strong> for workforce-management apps (overtime requests, scheduling, time-off, shift swaps).</li>
+                <li>Designed and maintained <strong>REST APIs</strong> and workflow automation supporting <strong>10,000+ scheduling requests</strong> across enterprise workflows.</li>
+                <li>Implemented secure authentication &amp; authorization with <strong>Azure AD</strong>, <strong>OAuth 2.0</strong>, and <strong>RBAC</strong>.</li>
+                <li>Diagnosed and resolved <strong>production issues</strong> via root-cause analysis, log investigation, and database performance tuning.</li>
+              </ul>
+              <div class="tl-card__tags">
+                <span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>REST APIs</span><span>OAuth 2.0</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">03</span>
+          <h2 class="section__title">Technical <span class="grad-text">skills</span></h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill-cat glass reveal">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">💻</span> Languages</h3>
+            <div class="skill-tags"><span>Java</span><span>C++</span><span>TypeScript</span><span>JavaScript</span></div>
+          </div>
+          <div class="skill-cat glass reveal" data-delay="60">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">🧠</span> Core CS</h3>
+            <div class="skill-tags"><span>Data Structures &amp; Algorithms</span><span>OOD</span><span>Design Patterns</span><span>Multithreading</span></div>
+          </div>
+          <div class="skill-cat glass reveal" data-delay="120">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">⚙️</span> Backend</h3>
+            <div class="skill-tags"><span>Spring Boot</span><span>Hibernate</span><span>JPA</span><span>REST APIs</span><span>Microservices</span></div>
+          </div>
+          <div class="skill-cat glass reveal" data-delay="180">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">🗄️</span> Databases</h3>
+            <div class="skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>SQL</span><span>Query Optimization</span></div>
+          </div>
+          <div class="skill-cat glass reveal" data-delay="240">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">☁️</span> Cloud &amp; DevOps</h3>
+            <div class="skill-tags"><span>AWS</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Linux</span></div>
+          </div>
+          <div class="skill-cat glass reveal" data-delay="300">
+            <h3 class="skill-cat__title"><span class="skill-cat__ico">🛠️</span> Practices</h3>
+            <div class="skill-tags"><span>System Design</span><span>Distributed Systems</span><span>Performance</span><span>Debugging</span><span>Unit Testing</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">04</span>
+          <h2 class="section__title">Featured <span class="grad-text">projects</span></h2>
+        </header>
+
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="java">Java</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="devops">DevOps</button>
+        </div>
+
+        <div class="projects" id="projects-grid">
+          <article class="project glass reveal" data-tags="java backend devops">
+            <div class="project__top">
+              <div class="project__icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zm0 5l9 4 9-4M3 17l9 4 9-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+              </div>
+              <div class="project__links">
+                <a href="#" aria-label="View code" title="Code">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project__title">Order Management System</h3>
+            <p class="project__desc">
+              Backend platform for orders, inventory, and payment workflows. Built CRUD
+              APIs with validation, exception handling, and persistence via Spring Data JPA,
+              then containerized with Docker following layered architecture.
+            </p>
+            <ul class="project__highlights">
+              <li>RESTful order, inventory &amp; payment APIs</li>
+              <li>Robust validation &amp; centralized exception handling</li>
+              <li>Dockerized, layered, maintainable architecture</li>
+            </ul>
+            <div class="project__tags">
+              <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span><span>JPA</span>
+            </div>
+          </article>
+
+          <!-- Placeholder card encouraging more work / GitHub -->
+          <article class="project project--cta glass reveal" data-tags="all" data-delay="120">
+            <div class="project__cta-inner">
+              <div class="project__icon project__icon--lg">
+                <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <h3 class="project__title">More on the way</h3>
+              <p class="project__desc">Actively building &amp; open-sourcing backend projects. Let's connect to see what's next.</p>
+              <a class="btn btn--ghost" href="https://leetcode.com/jayathecoder" target="_blank" rel="noopener">See my code →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education + Achievements ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">05</span>
+          <h2 class="section__title">Education &amp; <span class="grad-text">achievements</span></h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="edu-card glass reveal">
+            <div class="edu-card__icon">🎓</div>
+            <div>
+              <h3 class="edu-card__deg">B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="edu-card__school">APJ Abdul Kalam Technical University · Lucknow</p>
+              <div class="edu-card__meta">
+                <span class="badge badge--accent">CGPA 9.2</span>
+                <span class="edu-card__date">Aug 2019 — Jul 2023</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="edu-card glass reveal" data-delay="120">
+            <div class="edu-card__icon">🏆</div>
+            <div>
+              <h3 class="edu-card__deg">Academic Excellence Award</h3>
+              <p class="edu-card__school">Top rank — Computer Science Engineering Department</p>
+              <div class="edu-card__meta">
+                <a class="badge" href="https://www.linkedin.com/posts/jaya-vishwakarma-774b29216_bbd-academicexcellence-academicachievement-activity-7126250515427901442-nqG4" target="_blank" rel="noopener">View on LinkedIn ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <span class="section__index">06</span>
+          <h2 class="section__title">Let's <span class="grad-text">build something</span></h2>
+          <p class="section__sub">Have a role, project, or idea? My inbox is always open.</p>
+        </header>
+
+        <div class="contact">
+          <form class="contact__form glass reveal" id="contactForm" novalidate>
+            <!-- Replace with your Web3Forms access key to enable real delivery -->
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New message from your portfolio" />
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="field__err" data-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="field__err" data-for="email"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about it…" required></textarea>
+              <span class="field__err" data-for="message"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+              <span class="btn__label">Send message</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <aside class="contact__aside reveal" data-delay="120">
+            <a class="contact__item glass" href="mailto:jayas9239@gmail.com">
+              <span class="contact__ico">✉️</span>
+              <span><strong>Email</strong><br>jayas9239@gmail.com</span>
+            </a>
+            <a class="contact__item glass" href="tel:+916306393453">
+              <span class="contact__ico">📞</span>
+              <span><strong>Phone</strong><br>+91 63063 93453</span>
+            </a>
+            <a class="contact__item glass" href="https://linkedin.com/in/jaya-vishwakarma-774b29216" target="_blank" rel="noopener">
+              <span class="contact__ico">in</span>
+              <span><strong>LinkedIn</strong><br>jaya-vishwakarma</span>
+            </a>
+            <div class="contact__item glass">
+              <span class="contact__ico">📍</span>
+              <span><strong>Location</strong><br>Pune, India</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">JV</span>
+      <p>© <span id="year"></span> Jaya Vishwakarma — Designed &amp; built with care.</p>
+      <a href="#hero" class="footer__top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
